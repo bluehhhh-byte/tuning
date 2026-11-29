@@ -1363,7 +1363,8 @@
     el.ttsWaveDot.classList.toggle('speaking', isPlaying);
     el.orb.classList.toggle('playing', isPlaying);
     el.ttsPlayIcon.textContent = isPlaying ? '⏸' : '▶';
-    el.btnTtsSpeed.textContent = state.ttsRate.toFixed(1) + '×';
+    const rateLabel = String(Math.round(state.ttsRate * 100) / 100);
+    el.btnTtsSpeed.textContent = (rateLabel.includes('.') ? rateLabel : rateLabel + '.0') + '×';
 
     let chapLabel = '';
     if (audiobook.available && audiobook.chapterId) {
