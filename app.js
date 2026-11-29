@@ -139,7 +139,7 @@
     deckOpen: false,
     bookmarks: [],
     ttsStatus: 'stopped', // 'stopped' | 'playing' | 'paused'
-    ttsRate: 1.0,
+    ttsRate: 1.3,
     ttsParaOffset: 0,
     ttsVoice: 'm', // 'm' | 'f' — which pre-rendered voice set (audio/m, audio/f)
     seasonFx: true
@@ -1006,6 +1006,7 @@
   async function setTtsVoice(key) {
     if (key === state.ttsVoice) return;
     state.ttsVoice = key;
+    state.ttsRate = key === 'm' ? 1.3 : 1.0;
     saveSettings();
     applyVisualSettings();
     const resume = audiobook.available && state.ttsStatus === 'playing' ? { c: audiobook.chapterId, p: audiobook.paraIndex } : null;
@@ -1328,7 +1329,7 @@
   }
 
   function cycleTtsSpeed() {
-    const speeds = [0.9, 1.0, 1.1, 1.25];
+    const speeds = [0.9, 1.0, 1.1, 1.25, 1.3];
     const idx = speeds.findIndex((s) => Math.abs(s - state.ttsRate) < 0.03);
     ttsSetRate(speeds[(idx + 1) % speeds.length]);
   }
@@ -1362,7 +1363,7 @@
     el.ttsWaveDot.classList.toggle('speaking', isPlaying);
     el.orb.classList.toggle('playing', isPlaying);
     el.ttsPlayIcon.textContent = isPlaying ? '⏸' : '▶';
-    el.btnTtsSpeed.textContent = state.ttsRate.toFixed(1) + 'x';
+    el.btnTtsSpeed.textContent = state.ttsRate.toFixed(1) + '×';
 
     let chapLabel = '';
     if (audiobook.available && audiobook.chapterId) {
