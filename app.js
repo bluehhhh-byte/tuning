@@ -278,6 +278,7 @@
         if (p.lineHeight) state.lineHeight = Math.min(2.4, Math.max(1.5, Number(p.lineHeight)));
         if (p.mode === 'scroll' || p.mode === 'flip') state.mode = p.mode;
         if (p.ttsVoice === 'm' || p.ttsVoice === 'f') state.ttsVoice = p.ttsVoice;
+        state.ttsRate = state.ttsVoice === 'm' ? 1.3 : 1.0;
         if (typeof p.seasonFx === 'boolean') state.seasonFx = p.seasonFx;
       }
       const bmRaw = localStorage.getItem(STORAGE_KEY_BOOKMARKS);
