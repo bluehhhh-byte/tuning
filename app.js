@@ -160,8 +160,13 @@
     45: { key: 'rain', density: 0.3 }   // 가는 비
   };
 
-  // 장면 이미지: repo의 scenes/01.png … 21.png 를 올리면 자동 연결. 없는 파일은 조용히 건너뜀
-  const SCENE_IMAGE_FILES = {};
+  // 장면 이미지: repo의 scenes/01.png … 61.png 를 올리면 자동 연결. 없는 파일은 조용히 건너뜀
+  const SCENE_IMAGE_FILES = {
+    1: '01', 2: '02', 7: '07', 11: '11', 12: '12', 13: '13',
+    17: '17', 19: '19', 21: '21', 25: '25', 29: '29', 30: '30',
+    33: '33', 35: '35', 38: '38', 39: '39', 43: '43', 46: '46',
+    48: '48', 50: '50', 52: '52', 53: '53', 60: '60', 61: '61'
+  };
   const SCENE_IMAGES = {};
   function probeSceneImages() {
     return Promise.all(Object.entries(SCENE_IMAGE_FILES).map(([sc, f]) => {
