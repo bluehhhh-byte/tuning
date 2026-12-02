@@ -50,6 +50,14 @@
       },
       {
           "kind": "음악",
+          "by": "조성진",
+          "title": "쇼팽 발라드 1번 G단조, Op. 23 (라이브)",
+          "year": 2016,
+          "url": "https://www.youtube.com/watch?v=taY5oHleS4I",
+          "note": "경애가 1997년 콩쿠르 본선에서 치다 한 음을 틀린 곡. 마지막 녹음에서 다시 친다."
+      },
+      {
+          "kind": "음악",
           "by": "권진아, 죠지",
           "title": "어른처럼",
           "year": 2021,
@@ -103,14 +111,6 @@
           "year": 2021,
           "url": "https://www.youtube.com/results?search_query=%EA%B6%8C%EC%A7%84%EC%95%84%20%EC%97%AC%ED%96%89%EA%B0%80",
           "note": "잊으려는 게 아니라 추억을 꺼내러 떠나는 여행, 돌아올 준비가 된 마음."
-      },
-      {
-          "kind": "피아노",
-          "by": "조성진",
-          "title": "쇼팽 발라드 1번 G단조, Op. 23 (라이브)",
-          "year": 2016,
-          "url": "https://www.youtube.com/watch?v=taY5oHleS4I",
-          "note": "경애가 1997년 콩쿠르 본선에서 치다 한 음을 틀린 곡. 마지막 녹음에서 다시 친다."
       }
   ];
 
