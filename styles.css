@@ -902,3 +902,10 @@ p.novel-para:has(> .who) { display: flow-root; }
 /* 제사 네 줄 간격을 똑같이, 조금 촘촘하게 */
 .cover-epigraph { line-height: 1.5; }
 .cover-epigraph .epigraph-gap { margin-top: 0; }
+
+/* 인물 이름 색: 경애(붉은 계열) · 도현(푸른 계열) · 서진(초록 계열) · 그 밖의 인물은 기본색 */
+:root { --who-kyeongae: #b4443a; --who-dohyun: #2c6f9a; --who-seojin: #3f7d4e; }
+html[data-theme="starlight"] { --who-kyeongae: #ef9a8f; --who-dohyun: #8fc4e6; --who-seojin: #a6d9a0; }
+.who-kyeongae { color: var(--who-kyeongae); }
+.who-dohyun { color: var(--who-dohyun); }
+.who-seojin { color: var(--who-seojin); }

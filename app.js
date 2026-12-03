@@ -116,6 +116,8 @@
 
   // Signs and inscriptions quoted in the text → bold
   const SIGN_TEXTS = ['[음악]', '지나치게 정확한 연주는 반려될 수 있습니다.'];
+  // 주요 인물은 이름 색을 달리한다 (나머지 등장인물은 기본색)
+  const WHO_CLASS = { 경애: 'kyeongae', 도현: 'dohyun', 서진: 'seojin' };
   function paraHtml(text) {
     if (/^\*[^*]+\*$/.test(text)) return `<em class="aside">${escapeHtml(text.slice(1, -1))}</em>`; // 3장 듀엣 독백
     let html = escapeHtml(text);
@@ -125,7 +127,7 @@
     if (sm) return `<span class="scene-head">${html}</span>` + (SCENE_IMAGES[sm[1]] ? `<img class="scene-img" src="${SCENE_IMAGES[sm[1]]}" alt="" width="1600" height="900" loading="lazy">` : '');
     const lm = text.match(/^(화면|회상 몽타주|회상|다시 현재)(?: — | (?=\(S#))/);
     if (lm) return `<span class="sc-insert"><span class="sc-badge">${lm[1]}</span>${html.slice(escapeHtml(lm[0]).length)}</span>`;
-    return html.replace(/^([^:<(]{1,24}?)(?: \(([^)]+)\))? : /, (m, who, tag) => `<span class="who">${who}</span>` + (tag ? `<span class="who-tag">${tag}</span>` : ''));
+    return html.replace(/^([^:<(]{1,24}?)(?: \(([^)]+)\))? : /, (m, who, tag) => `<span class="who${WHO_CLASS[who.trim()] ? ' who-' + WHO_CLASS[who.trim()] : ''}">${who}</span>` + (tag ? `<span class="who-tag">${tag}</span>` : ''));
   }
 
   // Line-art motif per chapter (64×64, stroke = currentColor)
