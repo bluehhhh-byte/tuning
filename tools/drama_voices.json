@@ -1,0 +1,21 @@
+{
+  "_설명": "오디오 드라마판 목소리 배정. voice는 Edge TTS 한국어 3종(Hyunsu·InJoon 남, SunHi 여) 중 하나, rate·pitch로 인물을 구분한다. 배역은 작품 원고에서 성별·나이가 밝혀진 것은 그대로, 밝혀지지 않은 조연은 임의 배정(작가 확인 대상).",
+  "narrator": {"voice": "ko-KR-HyunsuMultilingualNeural", "rate": "-6%", "pitch": "-8Hz"},
+  "screen":   {"voice": "ko-KR-HyunsuMultilingualNeural", "rate": "+8%", "pitch": "+12Hz"},
+  "fallback": {"voice": "ko-KR-InJoonNeural", "rate": "+0%", "pitch": "+0Hz"},
+  "aliases": {},
+  "speakers": {
+    "경애":   {"voice": "ko-KR-SunHiNeural", "rate": "-2%", "pitch": "-6Hz"},
+    "서진":   {"voice": "ko-KR-SunHiNeural", "rate": "+4%", "pitch": "+8Hz"},
+    "도현":   {"voice": "ko-KR-InJoonNeural", "rate": "-8%", "pitch": "-12Hz"},
+    "의사":   {"voice": "ko-KR-InJoonNeural", "rate": "+2%", "pitch": "+2Hz"},
+    "상담사": {"voice": "ko-KR-SunHiNeural", "rate": "+2%", "pitch": "+1Hz"},
+    "집주인": {"voice": "ko-KR-SunHiNeural", "rate": "+0%", "pitch": "+0Hz"},
+    "수녀":   {"voice": "ko-KR-SunHiNeural", "rate": "-8%", "pitch": "-10Hz"},
+    "주인":   {"voice": "ko-KR-InJoonNeural", "rate": "-12%", "pitch": "-18Hz"},
+    "동료":   {"voice": "ko-KR-InJoonNeural", "rate": "+3%", "pitch": "+5Hz"},
+    "아이1":  {"voice": "ko-KR-SunHiNeural", "rate": "+6%", "pitch": "+26Hz"},
+    "아이2":  {"voice": "ko-KR-InJoonNeural", "rate": "+6%", "pitch": "+24Hz"},
+    "아이3":  {"voice": "ko-KR-SunHiNeural", "rate": "+10%", "pitch": "+20Hz"}
+  }
+}
