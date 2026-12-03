@@ -468,7 +468,7 @@
       </div>`;
   const creditsBottomHtml = (withButton) => `
       <div class="credits-bottom">
-        <span class="credits-sign">조율 · 2026. 11. 29.</span>
+        <span class="credits-sign">조율 · 2026. 12. 3.</span>
         ${withButton ? '<button type="button" class="btn-open-book btn-back-cover" data-action="back-to-cover">처음으로 돌아가기</button>' : ''}
         <a class="btn-open-book btn-back-cover btn-to-library" href="${escapeHtml(libraryHref())}" data-action="back-to-library">서재로 돌아가기</a>
       </div>`;
